@@ -1,0 +1,9 @@
+.navbar-brand img {
+    height: 40px;
+    width: auto;
+    margin-right: 10px;
+}
+.carousel-inner img {
+    height: 400px;
+    object-fit: cover;
+}
